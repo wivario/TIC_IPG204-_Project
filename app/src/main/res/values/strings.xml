@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">TIC IPG204</string>
+
+    <string name="search_tasks">Search tasks...</string>
+    <string name="search_notes">Search notes...</string>
+    <string name="add">Add</string>
+    <string name="notes">Notes</string>
+    <string name="reports">Reports</string>
+    <string name="no_tasks">No tasks yet. Tap + to add one.</string>
+    <string name="no_notes">No notes yet. Tap + to add one.</string>
+
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="priority">Priority</string>
+    <string name="due">Due</string>
+    <string name="due_hint">Due date (YYYY-MM-DD)</string>
+
+    <string name="normal">Normal</string>
+    <string name="important">Important</string>
+    <string name="urgent">Urgent</string>
+
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="add_note">Add Note</string>
+
+    <string name="note">Note</string>
+    <string name="tag">Tag</string>
+    <string name="note_hint">Note text</string>
+    <string name="tag_hint">Tag (e.g., urgent, important, normal)</string>
+
+    <string name="enter_title">Please enter title</string>
+    <string name="task_added">Task added</string>
+    <string name="task_updated">Task updated</string>
+    <string name="task_deleted">Task deleted</string>
+
+    <string name="enter_note_text">Please enter note text</string>
+    <string name="note_added">Note added</string>
+    <string name="note_updated">Note updated</string>
+    <string name="note_deleted">Note deleted</string>
+</resources>

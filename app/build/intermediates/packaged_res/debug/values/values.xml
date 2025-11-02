@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add">Add</string>
+    <string name="add_note">Add Note</string>
+    <string name="app_name">TIC IPG204</string>
+    <string name="delete">Delete</string>
+    <string name="description">Description</string>
+    <string name="due">Due</string>
+    <string name="due_hint">Due date (YYYY-MM-DD)</string>
+    <string name="enter_note_text">Please enter note text</string>
+    <string name="enter_title">Please enter title</string>
+    <string name="important">Important</string>
+    <string name="no_notes">No notes yet. Tap + to add one.</string>
+    <string name="no_tasks">No tasks yet. Tap + to add one.</string>
+    <string name="normal">Normal</string>
+    <string name="note">Note</string>
+    <string name="note_added">Note added</string>
+    <string name="note_deleted">Note deleted</string>
+    <string name="note_hint">Note text</string>
+    <string name="note_updated">Note updated</string>
+    <string name="notes">Notes</string>
+    <string name="priority">Priority</string>
+    <string name="reports">Reports</string>
+    <string name="save">Save</string>
+    <string name="search_notes">Search notes...</string>
+    <string name="search_tasks">Search tasks...</string>
+    <string name="tag">Tag</string>
+    <string name="tag_hint">Tag (e.g., urgent, important, normal)</string>
+    <string name="task_added">Task added</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="task_updated">Task updated</string>
+    <string name="title">Title</string>
+    <string name="urgent">Urgent</string>
+    <style name="Theme.AppDefault" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@android:color/holo_blue_dark</item>
+    </style>
+</resources>
